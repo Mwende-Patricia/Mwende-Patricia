@@ -28,16 +28,7 @@ I combine customer support experience with data skills to spot patterns and turn
 - 🔮 Predictive modelling
 - 📈 Dashboards and data visualisation
 - 💰 Financial data analysis
-
----
-
-## 🚀 Featured projects
-
-| Project | What it does | Tools |
-| --- | --- | --- |
-| 🎧 [Customer Support Ticket Analysis](https://github.com/Mwende-Patricia/customer-support-ticket-analysis) | Explores ticket trends, issue types, operational performance and customer satisfaction. | Power BI |
-| 📦 [Predicting Lead Times](https://github.com/Mwende-Patricia/supply-chain-lead-time-prediction) | Random Forest model that predicts supply chain lead times. R² of 0.81 on test data. | Python, Scikit-learn, Pandas |
-
+  
 ---
 
 ## 🛠️ Tech stack
@@ -52,15 +43,13 @@ I combine customer support experience with data skills to spot patterns and turn
 
 ## 📜 Certifications
 
-- Data Analysis Certificate
 - Data Science Certificate
 
 ---
 
 ## 🌱 Currently learning
 
-- SQL for data analysis
-- Python for data analysis and visualisation
+- Python for data science and machine learning
 - Power BI dashboards
 
 ---
